@@ -1,0 +1,25 @@
+---
+componentName: androos
+welcomeStyleCalamares: false
+windowExpanding: fullscreen
+sidebar: widget
+navigation: widget
+strings:
+  productName: AndroOS
+  shortProductName: AndroOS
+  version: "3.1"
+  shortVersion: "3.1"
+  versionedName: AndroOS 3.1
+  shortVersionedName: AndroOS 3.1
+  bootloaderEntryName: AndroOS
+images:
+  productLogo: "logo.png"
+  productIcon: "logo.png"
+  productWelcome: "logo.png"
+slideshow: "show.qml"
+slideshowAPI: 2
+style:
+  SidebarBackground: "#15121f"
+  SidebarText: "#ffffff"
+  SidebarTextCurrent: "#15121f"
+  SidebarBackgroundCurrent: "#ff6f91"
